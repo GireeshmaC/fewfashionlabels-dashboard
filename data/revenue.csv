@@ -1,0 +1,122 @@
+company,tier,currency,year,revenue_bn
+Hermès,Luxury,EUR,2010,2.40
+Hermès,Luxury,EUR,2011,2.84
+Hermès,Luxury,EUR,2012,3.48
+Hermès,Luxury,EUR,2013,3.75
+Hermès,Luxury,EUR,2014,4.12
+Hermès,Luxury,EUR,2015,4.84
+Hermès,Luxury,EUR,2016,5.20
+Hermès,Luxury,EUR,2017,5.55
+Hermès,Luxury,EUR,2018,5.97
+Hermès,Luxury,EUR,2019,6.88
+Hermès,Luxury,EUR,2020,6.39
+Hermès,Luxury,EUR,2021,8.98
+Hermès,Luxury,EUR,2022,11.60
+Hermès,Luxury,EUR,2023,13.43
+Hermès,Luxury,EUR,2024,15.17
+Hermès,Luxury,EUR,2025,16.00
+LVMH,Luxury,EUR,2010,20.32
+LVMH,Luxury,EUR,2011,23.66
+LVMH,Luxury,EUR,2012,27.97
+LVMH,Luxury,EUR,2013,29.02
+LVMH,Luxury,EUR,2014,30.64
+LVMH,Luxury,EUR,2015,35.66
+LVMH,Luxury,EUR,2016,37.60
+LVMH,Luxury,EUR,2017,42.64
+LVMH,Luxury,EUR,2018,46.83
+LVMH,Luxury,EUR,2019,53.67
+LVMH,Luxury,EUR,2020,44.65
+LVMH,Luxury,EUR,2021,64.22
+LVMH,Luxury,EUR,2022,79.18
+LVMH,Luxury,EUR,2023,86.15
+LVMH,Luxury,EUR,2024,84.68
+LVMH,Luxury,EUR,2025,80.81
+Kering,Luxury,EUR,2017,10.82
+Kering,Luxury,EUR,2018,13.67
+Kering,Luxury,EUR,2019,15.88
+Kering,Luxury,EUR,2020,13.10
+Kering,Luxury,EUR,2021,17.65
+Kering,Luxury,EUR,2022,20.35
+Kering,Luxury,EUR,2023,19.57
+Kering,Luxury,EUR,2024,16.87
+Kering,Luxury,EUR,2025,14.68
+Ralph Lauren,Luxury,USD,2010,5.66
+Ralph Lauren,Luxury,USD,2011,6.86
+Ralph Lauren,Luxury,USD,2012,6.95
+Ralph Lauren,Luxury,USD,2013,7.45
+Ralph Lauren,Luxury,USD,2014,7.62
+Ralph Lauren,Luxury,USD,2015,7.41
+Ralph Lauren,Luxury,USD,2016,6.65
+Ralph Lauren,Luxury,USD,2017,6.18
+Ralph Lauren,Luxury,USD,2018,6.31
+Ralph Lauren,Luxury,USD,2019,6.16
+Ralph Lauren,Luxury,USD,2020,4.40
+Ralph Lauren,Luxury,USD,2021,6.22
+Ralph Lauren,Luxury,USD,2022,6.44
+Ralph Lauren,Luxury,USD,2023,6.63
+Ralph Lauren,Luxury,USD,2024,7.08
+Ralph Lauren,Luxury,USD,2025,8.11
+Inditex (Zara),Mid-range,EUR,2010,12.53
+Inditex (Zara),Mid-range,EUR,2011,13.79
+Inditex (Zara),Mid-range,EUR,2012,15.95
+Inditex (Zara),Mid-range,EUR,2013,16.72
+Inditex (Zara),Mid-range,EUR,2014,18.12
+Inditex (Zara),Mid-range,EUR,2015,20.90
+Inditex (Zara),Mid-range,EUR,2016,23.31
+Inditex (Zara),Mid-range,EUR,2017,25.34
+Inditex (Zara),Mid-range,EUR,2018,26.14
+Inditex (Zara),Mid-range,EUR,2019,28.29
+Inditex (Zara),Mid-range,EUR,2020,20.40
+Inditex (Zara),Mid-range,EUR,2021,27.72
+Inditex (Zara),Mid-range,EUR,2022,32.57
+Inditex (Zara),Mid-range,EUR,2023,35.95
+Inditex (Zara),Mid-range,EUR,2024,38.63
+Inditex (Zara),Mid-range,EUR,2025,39.86
+H&M,Mid-range,SEK,2010,108.48
+H&M,Mid-range,SEK,2011,110.00
+H&M,Mid-range,SEK,2012,120.80
+H&M,Mid-range,SEK,2013,128.56
+H&M,Mid-range,SEK,2014,151.42
+H&M,Mid-range,SEK,2015,180.86
+H&M,Mid-range,SEK,2016,192.27
+H&M,Mid-range,SEK,2017,200.00
+H&M,Mid-range,SEK,2018,210.40
+H&M,Mid-range,SEK,2019,232.76
+H&M,Mid-range,SEK,2020,187.03
+H&M,Mid-range,SEK,2021,198.97
+H&M,Mid-range,SEK,2022,223.55
+H&M,Mid-range,SEK,2023,236.04
+H&M,Mid-range,SEK,2024,234.48
+H&M,Mid-range,SEK,2025,228.29
+Gap Inc.,Mid-range,USD,2010,14.66
+Gap Inc.,Mid-range,USD,2011,14.55
+Gap Inc.,Mid-range,USD,2012,15.65
+Gap Inc.,Mid-range,USD,2013,16.15
+Gap Inc.,Mid-range,USD,2014,16.44
+Gap Inc.,Mid-range,USD,2015,15.80
+Gap Inc.,Mid-range,USD,2016,15.52
+Gap Inc.,Mid-range,USD,2017,15.86
+Gap Inc.,Mid-range,USD,2018,16.58
+Gap Inc.,Mid-range,USD,2019,16.38
+Gap Inc.,Mid-range,USD,2020,13.80
+Gap Inc.,Mid-range,USD,2021,16.67
+Gap Inc.,Mid-range,USD,2022,15.62
+Gap Inc.,Mid-range,USD,2023,14.89
+Gap Inc.,Mid-range,USD,2024,15.09
+Gap Inc.,Mid-range,USD,2025,15.37
+Abercrombie,Mid-range,USD,2010,3.47
+Abercrombie,Mid-range,USD,2011,4.16
+Abercrombie,Mid-range,USD,2012,4.51
+Abercrombie,Mid-range,USD,2013,4.12
+Abercrombie,Mid-range,USD,2014,3.74
+Abercrombie,Mid-range,USD,2015,3.52
+Abercrombie,Mid-range,USD,2016,3.33
+Abercrombie,Mid-range,USD,2017,3.49
+Abercrombie,Mid-range,USD,2018,3.59
+Abercrombie,Mid-range,USD,2019,3.62
+Abercrombie,Mid-range,USD,2020,3.13
+Abercrombie,Mid-range,USD,2021,3.71
+Abercrombie,Mid-range,USD,2022,3.70
+Abercrombie,Mid-range,USD,2023,4.28
+Abercrombie,Mid-range,USD,2024,4.95
+Abercrombie,Mid-range,USD,2025,5.27
